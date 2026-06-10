@@ -46,4 +46,20 @@ const register = async (req, res, next) => {
     next(error);
   }
 };
-module.exports = { login, register };
+
+const get_login = async (req, res, next) => {
+  try {
+    res.status(200).json({ result: "Login is working" });
+  } catch (error) {
+    next(error);
+  }
+};
+
+const get_register = async (req, res, next) => {
+  try {
+    res.status(200).json({ result: "Registration is working" });
+  } catch (error) {
+    next(error);
+  }
+};
+module.exports = { login, register, get_login, get_register };
